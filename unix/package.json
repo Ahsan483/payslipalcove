@@ -1,9 +1,9 @@
 {
-  "name": "payslipdesk",
-  "productName": "PayslipDesk",
-  "version": "1.1.0",
+  "name": "payslipalcove",
+  "productName": "PayslipAlcove",
+  "version": "1.2.0",
   "description": "Payslips for the whole team, every pay day.",
-  "homepage": "https://www.codeprojectsofficial.com/tools/payslipdesk",
+  "homepage": "https://www.codeprojectsofficial.com/tools/payslipalcove",
   "author": {
     "name": "Code Projects",
     "email": "codeprojectsofficial@gmail.com"
@@ -16,7 +16,7 @@
     "electron-builder": "26.18.0"
   },
   "build": {
-    "appId": "com.codeprojectsofficial.payslipdesk",
+    "appId": "com.codeprojectsofficial.payslipalcove",
     "copyright": "Code Projects",
     "files": [
       "main.js",

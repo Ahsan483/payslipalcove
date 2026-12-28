@@ -1,12 +1,12 @@
-# PayslipDesk: free payslip software
+# PayslipAlcove: free payslip software
 
 Save your company and staff once. Each pay day, start a pay run, change what is different, and print all the payslips together. It opens in the browser, and the salary data stays on your device.
 
-**[Open it in the browser](https://www.codeprojectsofficial.com/apps/payslipdesk)** or [download it](#download). Free, No sign-up, Works offline, Any number of staff.
+**[Open it in the browser](https://www.codeprojectsofficial.com/apps/payslipalcove)** or [download it](#download). Free, No sign-up, Works offline, Any number of staff.
 
-Made by [Code Projects](https://www.codeprojectsofficial.com). More about it: [PayslipDesk on codeprojectsofficial.com](https://www.codeprojectsofficial.com/tools/payslipdesk).
+Made by [Code Projects](https://www.codeprojectsofficial.com). More about it: [PayslipAlcove on codeprojectsofficial.com](https://www.codeprojectsofficial.com/tools/payslipalcove).
 
-![A pay run in PayslipDesk with five employees and their net pay](docs/payslipdesk-run.webp)
+![A pay run in PayslipAlcove with five employees and their net pay](docs/payslipalcove-run.webp)
 
 ## What it does
 
@@ -17,20 +17,20 @@ Made by [Code Projects](https://www.codeprojectsofficial.com). More about it: [P
 - **Year totals:** See gross pay, deductions and net pay per person, and export them for your accountant.
 - **More than one company:** Keep each company with its own staff, currency and payslips.
 
-![A payslip with earnings, deductions and net pay](docs/payslipdesk-slip.webp)
+![A payslip with earnings, deductions and net pay](docs/payslipalcove-slip.webp)
 
 ## Download
 
 | System | File | First start |
 |---|---|---|
-| Windows 10 and 11 | [PayslipDeskSetup.exe](https://github.com/Ahsan483/payslipdesk/releases/latest/download/PayslipDeskSetup.exe) | If Windows shows "Windows protected your PC", choose More info, then Run anyway. |
-| Mac with Apple chip | [PayslipDesk-mac-arm64.dmg](https://github.com/Ahsan483/payslipdesk/releases/latest/download/PayslipDesk-mac-arm64.dmg) | Drag it to Applications and open it. Then go to System Settings, Privacy & Security, Open Anyway. |
-| Mac with Intel chip | [PayslipDesk-mac-x64.dmg](https://github.com/Ahsan483/payslipdesk/releases/latest/download/PayslipDesk-mac-x64.dmg) | The same. |
-| Ubuntu, Debian, Mint | [PayslipDesk-linux-x64.deb](https://github.com/Ahsan483/payslipdesk/releases/latest/download/PayslipDesk-linux-x64.deb) | `sudo apt install ./PayslipDesk-linux-x64.deb` |
-| Other Linux | [PayslipDesk-linux-x64.AppImage](https://github.com/Ahsan483/payslipdesk/releases/latest/download/PayslipDesk-linux-x64.AppImage) | Make it executable, then open it. |
-| Android, iPhone, Chromebook | [Open the app](https://www.codeprojectsofficial.com/apps/payslipdesk) | Use "Install the app" in Chrome, or Share and Add to Home Screen on an iPhone. |
+| Windows 10 and 11 | [PayslipAlcoveSetup.exe](https://github.com/Ahsan483/payslipalcove/releases/latest/download/PayslipAlcoveSetup.exe) | If Windows shows "Windows protected your PC", choose More info, then Run anyway. |
+| Mac with Apple chip | [PayslipAlcove-mac-arm64.dmg](https://github.com/Ahsan483/payslipalcove/releases/latest/download/PayslipAlcove-mac-arm64.dmg) | Drag it to Applications and open it. Then go to System Settings, Privacy & Security, Open Anyway. |
+| Mac with Intel chip | [PayslipAlcove-mac-x64.dmg](https://github.com/Ahsan483/payslipalcove/releases/latest/download/PayslipAlcove-mac-x64.dmg) | The same. |
+| Ubuntu, Debian, Mint | [PayslipAlcove-linux-x64.deb](https://github.com/Ahsan483/payslipalcove/releases/latest/download/PayslipAlcove-linux-x64.deb) | `sudo apt install ./PayslipAlcove-linux-x64.deb` |
+| Other Linux | [PayslipAlcove-linux-x64.AppImage](https://github.com/Ahsan483/payslipalcove/releases/latest/download/PayslipAlcove-linux-x64.AppImage) | Make it executable, then open it. |
+| Android, iPhone, Chromebook | [Open the app](https://www.codeprojectsofficial.com/apps/payslipalcove) | Use "Install the app" in Chrome, or Share and Add to Home Screen on an iPhone. |
 
-The warnings appear because the installers are not signed with a paid certificate. GitHub builds them from this repository, and you can follow each build under [Actions](https://github.com/Ahsan483/payslipdesk/actions). Each release has a checksum list.
+The warnings appear because the installers are not signed with a paid certificate. GitHub builds them from this repository, and you can follow each build under [Actions](https://github.com/Ahsan483/payslipalcove/actions). Each release has a checksum list.
 
 ## How it works
 
@@ -49,7 +49,7 @@ Yes. There is no limit on companies, employees or payslips, and no watermark.
 In your own browser, on your device. It is not sent to us. This also means that you should download a backup now and then, because clearing the browser data deletes it.
 
 **Does it calculate tax?**
-No. Tax rules differ by country and change often. Enter the amounts from your accountant or tax office as deductions, and PayslipDesk adds up the rest.
+No. Tax rules differ by country and change often. Enter the amounts from your accountant or tax office as deductions, and PayslipAlcove adds up the rest.
 
 **Can my colleague use the same data?**
 Not at the same time. You can move the data with a backup file. For several users with their own logins, see PayFlow Pro.
@@ -71,7 +71,7 @@ Your files and data stay on your device. The installed program goes online only 
 
 ## Help and ideas
 
-Open an [issue](https://github.com/Ahsan483/payslipdesk/issues), or use the help page in the app. Please do not post private documents or real salary data.
+Open an [issue](https://github.com/Ahsan483/payslipalcove/issues), or use the help page in the app. Please do not post private documents or real salary data.
 
 ## Licence
 

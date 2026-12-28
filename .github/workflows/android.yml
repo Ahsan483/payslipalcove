@@ -5,7 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
 env:
-  APP: PayslipDesk
+  APP: PayslipAlcove
 jobs:
   test:
     runs-on: ubuntu-latest

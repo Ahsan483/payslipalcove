@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
 env:
-  APP: PayslipDesk
+  APP: PayslipAlcove
 jobs:
   windows:
     runs-on: windows-latest
