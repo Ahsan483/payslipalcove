@@ -4,6 +4,8 @@ Save your company and staff once. Each pay day, start a pay run, change what is 
 
 **[Open it in the browser](https://www.codeprojectsofficial.com/apps/payslipdesk)** or [download it](#download). Free, No sign-up, Works offline, Any number of staff.
 
+Made by [Code Projects](https://www.codeprojectsofficial.com). More about it: [PayslipDesk on codeprojectsofficial.com](https://www.codeprojectsofficial.com/tools/payslipdesk).
+
 ![A pay run in PayslipDesk with five employees and their net pay](docs/payslipdesk-run.webp)
 
 ## What it does
@@ -57,6 +59,11 @@ Press "Print payslips" and choose "Save as PDF" as the printer.
 
 **Can I install it and use it offline?**
 Yes. There are installers for Windows, Mac and Linux. On a Chromebook or Android phone, open the app in Chrome and use "Install the app". On an iPhone, use Share, then Add to Home Screen. After you have opened it once online, it also opens without a connection.
+
+## Guides
+
+- [How to make payslips for a small business](https://www.codeprojectsofficial.com/blog/payslips-for-a-small-business)
+- [How to make payslips from an Excel staff list](https://www.codeprojectsofficial.com/blog/payslips-from-an-excel-list)
 
 ## Privacy
 
