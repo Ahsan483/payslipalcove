@@ -1,6 +1,6 @@
 # PayslipAlcove: free payslip software
 
-Save your company and staff once. Each pay day, start a pay run, change what is different, and print all the payslips together. It opens in the browser, and the salary data stays on your device.
+PayslipAlcove makes payslips for a small company. Save your staff once. On pay day, change what is different and print all the payslips together. The salary data stays on your device.
 
 **[Open it in the browser](https://www.codeprojectsofficial.com/apps/payslipalcove)** or [download it](#download). Free, No sign-up, Works offline, Any number of staff.
 
